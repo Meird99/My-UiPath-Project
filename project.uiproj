@@ -1,0 +1,6 @@
+{
+  "Name": "Contacts",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Excel file Open.xaml"
+}
